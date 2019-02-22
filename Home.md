@@ -1,4 +1,7 @@
 - [Configure newsletter tool](https://github.com/Our-Company-Ltd/our.orders/wiki/Newsletter-tools)
 - [Accept more payments](https://github.com/Our-Company-Ltd/our.orders/wiki/Payments-services)
-- Intergate with your Website
+- Anatomy of the App
+- Database Providers
+- Document templates
+- Integrate with your Website
 - Add random content
