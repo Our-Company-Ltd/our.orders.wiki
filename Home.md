@@ -1,4 +1,4 @@
-Add newsletter tool
-Add payment providers
-Intergate with your Website
-Add random content
+- [Configure newsletter tool](https://github.com/Our-Company-Ltd/our.orders/wiki/Newsletter-tools)
+- Add payment providers
+- Intergate with your Website
+- Add random content
