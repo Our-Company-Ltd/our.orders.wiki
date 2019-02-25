@@ -3,10 +3,10 @@
 - [PayPal](#paypal)
 - [PostFinance](#postfinance)
 
-## <a name="stripe"></a> Stripe
+## <a name="stripe"></a> 💳 Stripe
 1. **Install Package**   
   Use the `Our.Orders.stripe` NuGet package manager inside Visual Studio, Xamarin Studio, or run the following command:
-  Package Manager Console:
+  Package Console:
   ```
   PM> Install-Package Our.Orders.stripe
   ```
