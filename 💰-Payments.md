@@ -1,3 +1,5 @@
+![Dashboard Screen](https://raw.githubusercontent.com/Our-Company-Ltd/our.orders/master/branding/OO_Screens/OO_Payments_01.png)
+
 # Add more payment services:
 - [Stripe](#stripe)
 - [PayPal](#paypal)
