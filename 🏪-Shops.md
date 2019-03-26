@@ -1,1 +1,2 @@
-![Dashboard Screen](https://raw.githubusercontent.com/Our-Company-Ltd/our.orders/master/branding/OO_Screens/OO_Orders_01.png)
+![Dashboard Screen](https://raw.githubusercontent.com/Our-Company-Ltd/our.orders/master/branding/OO_Screens/OO_Shops_01.png)
+![Dashboard Screen](https://raw.githubusercontent.com/Our-Company-Ltd/our.orders/master/branding/OO_Screens/OO_Shops_02.png)
